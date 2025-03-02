@@ -135,7 +135,6 @@
 
 > [!NOTE]
 > ### Создание клиента для Android
-> Способ работает только для 2.2!
 > Сервер Geometry Dash — `https://www.boomlings.com/database` — 34 символа<br>
 > Base64 — `aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL2RhdGFiYXNl` — 44 символа<br>
 > Музыка с библиотек — `https://www.newgrounds.com/audio/download/%i` — 44 символа
